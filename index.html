@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NILAMBARI | Fashion for Everyone</title>
+<meta name="description" content="Discover timeless styles for women and men at NILAMBARI. Fashion for Everyone.">
+<style>
+:root{--navy:#071b36;--navy2:#102b50;--gold:#c9a96e;--cream:#f7f6f2;--ink:#182334}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 16px #071b3625}
+.top{max-width:1180px;margin:auto;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:Georgia,serif;letter-spacing:5px;font-size:26px;font-weight:bold}.tag{font-size:10px;letter-spacing:3px;color:#d8c39d;margin-top:4px}
+nav{display:flex;gap:24px;align-items:center}nav a{color:#fff;text-decoration:none;font-size:13px;letter-spacing:1px}
+.hero{min-height:480px;background:linear-gradient(90deg,#06172bea,#06172e55),url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;color:#fff}
+.hero-inner{max-width:1180px;width:100%;margin:auto;padding:70px 22px}.eyebrow{color:#e0c18a;letter-spacing:4px;font-size:12px}.hero h1{font:clamp(42px,7vw,76px) Georgia,serif;max-width:650px;line-height:1.04;margin:18px 0}.hero p{max-width:450px;line-height:1.8;color:#e5e9ef}.btn{display:inline-block;background:var(--gold);color:#101c2c;padding:14px 25px;text-decoration:none;font-weight:bold;letter-spacing:1px;border:0;cursor:pointer}
+section{max-width:1180px;margin:auto;padding:68px 22px}.heading{text-align:center;margin-bottom:34px}.heading small{color:#a7834d;letter-spacing:3px}.heading h2{font:36px Georgia,serif;color:var(--navy);margin:10px 0}
+.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:30px}.filters button{border:1px solid #d8dce2;background:#fff;color:var(--navy);padding:10px 18px;cursor:pointer}.filters button.active,.filters button:hover{background:var(--navy);color:#fff}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{border:1px solid #eceef1;background:#fff}.product img{width:100%;height:300px;object-fit:cover;display:block;background:#eee}.pinfo{padding:17px}.pinfo small{color:#9a7849;letter-spacing:2px}.pinfo h3{font:21px Georgia,serif;margin:8px 0}.price{font-weight:bold;color:var(--navy);margin-bottom:14px}.pinfo a{display:block;text-align:center;background:var(--navy);color:white;padding:12px;text-decoration:none;font-size:12px;letter-spacing:1px}
+.about{background:var(--cream);max-width:none}.about-inner{max-width:1180px;margin:auto;padding:65px 22px;text-align:center}.about p{max-width:650px;margin:15px auto;line-height:1.8;color:#566171}
+footer{background:var(--navy);color:#fff;text-align:center;padding:34px 20px}footer strong{font:24px Georgia,serif;letter-spacing:4px}footer p{font-size:13px;color:#c8d0dc}
+@media(max-width:760px){nav{gap:12px}nav a{font-size:11px}.top{padding:15px}.logo{font-size:21px}.hero{min-height:410px}.products{grid-template-columns:repeat(2,1fr);gap:12px}.product img{height:220px}.pinfo{padding:12px}.pinfo h3{font-size:17px}}
+@media(max-width:440px){nav a:nth-child(2){display:none}.products{grid-template-columns:1fr 1fr}.product img{height:175px}.hero h1{font-size:43px}}
+</style>
+</head>
+<body>
+<header><div class="top"><div><div class="logo">NILAMBARI</div><div class="tag">FASHION FOR EVERYONE</div></div><nav><a href="#home">HOME</a><a href="#collection">COLLECTION</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></nav></div></header>
+<main>
+<div class="hero" id="home"><div class="hero-inner"><div class="eyebrow">NEW SEASON • NEW STYLE</div><h1>Style that speaks for you.</h1><p>Discover elegant everyday fashion and timeless looks for every moment. Find your style with NILAMBARI.</p><a class="btn" href="#collection">EXPLORE COLLECTION</a></div></div>
+<section id="collection"><div class="heading"><small>CURATED FOR YOU</small><h2>Our Collection</h2><p>Explore our latest picks for women and men.</p></div>
+<div class="filters"><button class="active" onclick="filterItems('all',this)">All</button><button onclick="filterItems('women',this)">Women's Fashion</button><button onclick="filterItems('men',this)">Men's Fashion</button></div>
+<div class="products" id="products">
+<article class="product" data-cat="women"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=85" onerror="this.src='https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80'" alt="Women's fashion"><div class="pinfo"><small>WOMEN</small><h3>Elegant Everyday Look</h3><div class="price">৳ 1,250</div><a href="https://wa.me/8801XXXXXXXXX?text=I%20want%20to%20order%20Elegant%20Everyday%20Look">ORDER ON WHATSAPP</a></div></article>
+<article class="product" data-cat="men"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=85" alt="Men's fashion"><div class="pinfo"><small>MEN</small><h3>Classic Street Style</h3><div class="price">৳ 1,450</div><a href="https://wa.me/8801XXXXXXXXX?text=I%20want%20to%20order%20Classic%20Street%20Style">ORDER ON WHATSAPP</a></div></article>
+<article class="product" data-cat="women"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=85" alt="Women's collection"><div class="pinfo"><small>WOMEN</small><h3>Modern Fashion Edit</h3><div class="price">৳ 1,650</div><a href="https://wa.me/8801XXXXXXXXX?text=I%20want%20to%20order%20Modern%20Fashion%20Edit">ORDER ON WHATSAPP</a></div></article>
+</div></section>
+<div class="about" id="about"><div class="about-inner"><div class="heading"><small>OUR PHILOSOPHY</small><h2>Elegance in Every Detail</h2></div><p>NILAMBARI brings together modern trends and timeless elegance. Our goal is simple: make style accessible to everyone, with carefully selected fashion for women and men.</p></div></div>
+</main>
+<footer id="contact"><strong>NILAMBARI</strong><p>FASHION FOR EVERYONE</p><p>For orders & enquiries, contact us on WhatsApp.</p><p>© 2026 NILAMBARI. All rights reserved.</p></footer>
+<script>function filterItems(cat,btn){document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.product').forEach(p=>p.style.display=cat==='all'||p.dataset.cat===cat?'':'none')}</script>
+</body></html>
